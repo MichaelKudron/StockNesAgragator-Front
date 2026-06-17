@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST http://localhost:8080/api/v1/company-view/search -H \"Content-Type: application/json\" -d \"{\\\\\"query\\\\\":\\\\\"\\\\\",\\\\\"market\\\\\":\\\\\"Gpw\\\\\",\\\\\"page\\\\\":0,\\\\\"size\\\\\":6,\\\\\"sortBy\\\\\":\\\\\"ticker\\\\\",\\\\\"sortDirection\\\\\":\\\\\"asc\\\\\"}\")",
+      "Bash(curl -s \"http://localhost:8080/api/v1/company-view/search?query=cd&page=0&size=6&sortBy=ticker&sortDirection=asc\")",
+      "Bash(curl -s \"http://localhost:8080/api/v1/company-view/search?query=a&market=Gpw&page=0&size=6\")"
+    ]
+  }
+}
